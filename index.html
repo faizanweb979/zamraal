@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZamRaal.pk — Jismaagh | Premium Natural Superfood</title>
+<meta name="description" content="Jismaagh — Pakistan's premium natural superfood. 30+ rare ingredients, 300g jar, Rs 1,500. Order on WhatsApp, Cash on Delivery.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --brown:#2B1A12; --brown2:#241610; --cream:#FFF8EC; --cream2:#FDF3DF;
+  --gold:#C9A227; --gold2:#D4AF37; --orange:#E85D04; --wa:#25D366;
+  --ink:#2B1A12; --muted:#7A6A5C; --line:#EADFC6; --terracotta:#C8653F;
+  --cream-text:rgba(255,248,236,.85);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Manrope,system-ui,-apple-system,'Segoe UI',sans-serif;
+  background:var(--cream); color:var(--ink);
+  font-size:16px; line-height:1.6; overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img,video{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+section[id]{scroll-margin-top:90px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Fraunces,Georgia,'Times New Roman',serif;font-weight:500;line-height:1.1;letter-spacing:-.01em}
+.eyebrow{font-family:Manrope,system-ui,sans-serif;font-size:12px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--orange)}
+.eyebrow.on-dark{color:var(--gold2)}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 52px}
+.sec-head h2{font-size:48px;margin-top:14px}
+.sec-head .rule{width:56px;height:2px;background:var(--gold);margin:18px auto 0}
+.sec-head p{margin-top:12px;color:var(--muted);font-size:17px}
+.rule-left{width:56px;height:2px;background:var(--gold);margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:none;cursor:pointer;
+  border-radius:999px;padding:14px 26px;font-family:Manrope,system-ui,sans-serif;font-size:15px;font-weight:800;
+  line-height:1;transition:transform .18s ease,box-shadow .18s ease}
+.btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-ghost{background:transparent;border:1.5px solid var(--gold);color:var(--brown)}
+.btn-orange{background:var(--orange);color:#fff}
+@media (hover:hover) and (min-width:1025px){.btn:hover{transform:translateY(-2px)}}
+
+/* ---------- Header ---------- */
+header{position:sticky;top:0;z-index:50;background:rgba(43,26,18,.97)}
+.header-in{max-width:1140px;margin:0 auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:44px;height:44px;border-radius:50%;border:2px solid var(--gold);object-fit:cover}
+.brand span{font-family:Fraunces,Georgia,serif;font-size:21px;font-weight:500;color:var(--cream);letter-spacing:.02em}
+.header-wa{padding:11px 18px;font-size:14px}
+
+/* ---------- Hero ---------- */
+.hero{background:var(--cream);padding:72px 0 80px}
+.hero-grid{display:grid;grid-template-columns:1fr .9fr;grid-template-areas:"head media" "body media";column-gap:64px;align-items:start;margin-bottom:36px}
+.hero-head{grid-area:head}
+.hero-head h1{font-size:96px;line-height:.95;margin-top:16px;animation:fadeUp .8s ease-out both}
+.hero-head h1 .dot{color:var(--gold)}
+.hero-urdu{font-family:Fraunces,Georgia,serif;font-size:28px;color:var(--gold);margin-top:16px}
+.hero-media{grid-area:media;position:relative}
+.hero-media::before{content:"";position:absolute;inset:0;transform:translate(16px,16px);border:1px solid var(--gold);border-radius:24px;z-index:0}
+.video-card{position:relative;z-index:1;aspect-ratio:4/5;border-radius:24px;overflow:hidden;
+  border:1px solid rgba(201,162,39,.6);box-shadow:0 34px 60px rgba(43,26,18,.28);background:var(--brown)}
+.video-card video{width:100%;height:100%;object-fit:cover}
+.ticket{position:absolute;z-index:2;left:-10px;bottom:-16px;transform:rotate(-4deg);
+  background:var(--cream);border:2px solid var(--gold);border-radius:12px;padding:10px 18px 9px;
+  box-shadow:0 10px 24px rgba(43,26,18,.22);text-align:left}
+.ticket b{display:block;font-family:Fraunces,Georgia,serif;font-weight:600;font-size:26px;line-height:1;color:var(--brown);white-space:nowrap}
+.ticket span{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.hero-body{grid-area:body}
+.hero-body .lead{font-size:17px;color:#5C4A3A;max-width:520px;margin-top:22px}
+.price-row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:24px}
+.price-row .price{font-family:Fraunces,Georgia,serif;font-size:44px;font-weight:500;color:var(--brown);white-space:nowrap}
+.price-row .per{font-size:15px;color:var(--muted);white-space:nowrap}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+.micro-trust{font-size:13px;color:var(--muted);margin-top:18px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.trust-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;border-top:1px solid rgba(201,162,39,.35);padding-top:28px}
+.trust-strip .t-val{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.trust-strip .t-lab{font-size:13px;color:var(--muted);margin-top:3px}
+
+/* ---------- Ticker ---------- */
+.ticker{background:var(--gold);overflow:hidden;padding:13px 0}
+.ticker-track{display:flex;width:max-content;animation:tick 30s linear infinite}
+.ticker-seq{display:flex;align-items:center;white-space:nowrap}
+.ticker-seq span{font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--brown);padding:0 14px}
+.ticker-seq .sep{color:var(--terracotta);padding:0}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- Sections ---------- */
+section.block{padding:96px 0}
+.ing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px 26px}
+@media (hover:hover) and (min-width:1025px){.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(43,26,18,.10)}}
+.card .num{font-family:Fraunces,Georgia,serif;font-size:34px;font-weight:500;color:var(--gold);line-height:1}
+.card h3{font-size:24px;margin-top:12px}
+.card .tag{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.card p{font-size:15px;color:var(--muted);margin-top:10px}
+
+/* ---------- The Jar (dark band) ---------- */
+.jar-band{background:var(--brown);color:var(--cream)}
+.jar-grid{display:grid;grid-template-columns:1fr .9fr;gap:64px;align-items:center}
+.jar-num{font-family:Fraunces,Georgia,serif;font-size:64px;font-weight:500;color:var(--gold2);line-height:1}
+.jar-copy h2{font-size:48px;color:var(--cream);margin-top:16px}
+.jar-copy h2 em{font-style:normal;color:var(--gold2)}
+.jar-copy p{color:var(--cream-text);font-size:17px;margin-top:18px;max-width:520px}
+.jar-copy .gold-line{font-family:Fraunces,Georgia,serif;font-size:22px;color:var(--gold2);margin-top:22px}
+.jar-photo{border-radius:20px;overflow:hidden;border:1px solid rgba(212,175,55,.5)}
+.jar-photo img{width:100%;aspect-ratio:1/1;object-fit:cover}
+
+/* ---------- Benefits ---------- */
+.ben-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ben-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px 26px}
+@media (hover:hover) and (min-width:1025px){.ben-card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(43,26,18,.10)}}
+.check{width:40px;height:40px;border-radius:50%;border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;
+  color:var(--gold);font-size:19px;font-weight:800;line-height:1}
+.ben-card h3{font-size:22px;margin-top:16px}
+.ben-card p{font-size:15px;color:var(--muted);margin-top:8px}
+
+/* ---------- Texture band ---------- */
+.texture{background:var(--cream)}
+.texture img{width:100%;height:520px;object-fit:cover}
+.texture figcaption{text-align:center;font-size:13px;color:var(--muted);padding:16px 20px 64px;background:var(--cream)}
+
+/* ---------- Packs ---------- */
+.packs{background:var(--cream2)}
+.pack-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
+.pack{background:#fff;border:1px solid var(--line);border-radius:20px;padding:34px 28px;text-align:center;display:flex;flex-direction:column}
+.pack .ptag{display:inline-block;align-self:center;font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;
+  background:var(--orange);color:#fff;border-radius:999px;padding:7px 14px}
+.pack h3{font-size:26px;margin-top:18px}
+.pack .psub{font-size:14px;color:var(--muted);margin-top:6px}
+.pack .pprice{font-family:Fraunces,Georgia,serif;font-size:40px;font-weight:500;margin-top:16px;white-space:nowrap}
+.pack .psave{font-size:13px;color:var(--muted);margin-top:4px}
+.stepper{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:22px}
+.stepper button{width:40px;height:40px;border-radius:50%;border:1px solid var(--gold);background:var(--cream);
+  color:var(--brown);font-size:20px;font-weight:700;cursor:pointer;line-height:1;font-family:Manrope,system-ui,sans-serif}
+.stepper button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.stepper .qty-val{font-size:20px;font-weight:800;min-width:28px;text-align:center}
+.pack .pack-order{width:100%;margin-top:20px}
+.pack.featured{background:var(--brown);border-color:var(--brown);color:var(--cream);box-shadow:0 24px 48px rgba(43,26,18,.28)}
+.pack.featured .ptag{background:var(--gold);color:var(--brown)}
+.pack.featured h3{color:var(--cream)}
+.pack.featured .psub{color:var(--cream-text)}
+.pack.featured .pprice{color:var(--gold2)}
+.pack.featured .psave{color:var(--cream-text)}
+.pack.featured .stepper button{background:transparent;border-color:var(--gold);color:var(--cream)}
+.pack.featured .stepper .qty-val{color:var(--cream)}
+@media (hover:hover) and (min-width:1025px){.pack:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(43,26,18,.10)}.pack.featured:hover{transform:scale(1.03) translateY(-4px)}}
+@media (min-width:1025px){.pack.featured{transform:scale(1.03)}}
+
+/* ---------- Watch ---------- */
+.reel-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:920px;margin:0 auto}
+.reel-card{position:relative;display:block;aspect-ratio:4/5;border-radius:24px;overflow:hidden;
+  border:1px solid rgba(201,162,39,.6);box-shadow:0 24px 48px rgba(43,26,18,.20);background:var(--brown)}
+.reel-card video{width:100%;height:100%;object-fit:cover}
+.reel-card .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;
+  background:rgba(232,93,4,.94);color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;
+  padding-left:5px;pointer-events:none;box-shadow:0 10px 28px rgba(43,26,18,.35)}
+.reel-card .scrim{position:absolute;left:0;right:0;bottom:0;padding:64px 22px 20px;
+  background:linear-gradient(to top,rgba(43,26,18,.88),rgba(43,26,18,0))}
+.reel-card .scrim b{display:block;font-family:Fraunces,Georgia,serif;font-size:22px;font-weight:500;color:#fff}
+.reel-card .scrim span{display:block;font-size:13px;color:rgba(255,255,255,.85);margin-top:4px}
+.reel-card .ig{position:absolute;top:14px;right:14px;background:rgba(43,26,18,.65);color:#fff;font-size:12px;font-weight:700;
+  letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:6px 12px}
+
+/* ---------- Order ---------- */
+.order-sec{background:var(--brown);color:var(--cream)}
+.order-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:start}
+.order-copy h2{font-size:48px;color:var(--cream);margin-top:14px}
+.order-copy>p{color:var(--cream-text);font-size:17px;margin-top:16px;max-width:460px}
+.contact-list{list-style:none;margin-top:28px}
+.contact-list li{display:flex;gap:12px;align-items:baseline;padding:11px 0;border-bottom:1px solid rgba(201,162,39,.25);font-size:15px}
+.contact-list li:last-child{border-bottom:none}
+.contact-list b{color:var(--gold2);font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;min-width:92px}
+.contact-list a{color:var(--cream)}
+.order-note{font-size:14px;color:var(--cream-text);margin-top:22px}
+.order-note b{color:var(--gold2)}
+.form-card{background:#fff;color:var(--ink);border-radius:20px;padding:32px 28px;box-shadow:0 20px 44px rgba(43,26,18,.08)}
+.form-card h3{font-size:24px;margin-bottom:6px}
+.form-card .f-sub{font-size:14px;color:var(--muted);margin-bottom:22px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:13px 14px;font-size:16px;font-family:Manrope,system-ui,sans-serif;
+  color:var(--ink);border:1px solid #E3D7C0;border-radius:12px;background:#FFFDF8}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,162,39,.25)}
+.field input:disabled{background:var(--cream2);color:var(--muted)}
+.field textarea{resize:vertical;min-height:56px}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.total-box{display:flex;align-items:center;justify-content:space-between;border:1.5px dashed var(--gold);
+  background:var(--cream);border-radius:12px;padding:14px 18px;margin:20px 0}
+.total-box span{font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.total-box b{font-family:Fraunces,Georgia,serif;font-size:24px;font-weight:600;color:var(--orange);white-space:nowrap}
+.form-submit{width:100%;padding:16px 26px;font-size:16px}
+.form-note{text-align:center;font-size:13px;color:var(--muted);margin-top:12px}
+
+/* ---------- FAQ ---------- */
+.faq-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 26px;margin-bottom:16px}
+.faq-item:last-child{margin-bottom:0}
+.faq-item h3{font-size:17px;font-family:Manrope,system-ui,sans-serif;font-weight:800;line-height:1.4}
+.faq-item p{font-size:15px;color:var(--muted);margin-top:8px}
+.faq-photo{border-radius:20px;overflow:hidden;border:1px solid rgba(201,162,39,.6);box-shadow:0 18px 36px rgba(43,26,18,.12)}
+.faq-photo img{width:100%;aspect-ratio:3/4;object-fit:cover}
+
+/* ---------- Footer ---------- */
+footer{background:var(--brown2);color:var(--cream)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px;padding:64px 0 40px}
+.foot-brand img{width:52px;height:52px;border-radius:50%;border:2px solid var(--gold);object-fit:cover}
+.foot-brand .fname{font-family:Fraunces,Georgia,serif;font-size:22px;margin-top:14px}
+.foot-brand .furdu{font-family:Fraunces,Georgia,serif;font-size:17px;color:var(--gold2);margin-top:8px}
+.foot-brand p{font-size:14px;color:var(--cream-text);margin-top:8px;max-width:340px}
+footer h4{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);margin-bottom:16px}
+.foot-list{list-style:none}
+.foot-list li{margin-bottom:10px;font-size:15px}
+.foot-list a{color:var(--cream-text)}
+.foot-list a:hover{color:var(--gold2)}
+.foot-bottom{border-top:1px solid rgba(201,162,39,.25);padding:22px 0 28px;font-size:13px;color:var(--cream-text)}
+.foot-bottom p+p{margin-top:8px}
+.foot-bottom .copy{color:rgba(255,248,236,.55)}
+
+/* ---------- Sticky bar (mobile only) ---------- */
+.sticky-bar{display:none}
+@media (max-width:768px){
+  .sticky-bar{position:fixed;bottom:0;left:0;right:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:14px;
+    background:#fff;border-top:2px solid var(--gold);box-shadow:0 -8px 24px rgba(43,26,18,.15);
+    padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+  .sticky-bar .sb-lab{font-size:13px;color:var(--muted)}
+  .sticky-bar .sb-price{font-family:Fraunces,Georgia,serif;font-size:20px;font-weight:600;color:var(--brown);line-height:1.15;white-space:nowrap}
+  .sticky-bar .btn{padding:12px 20px;font-size:14px}
+  body{padding-bottom:76px}
+}
+
+/* ---------- Tablet 769–1024 ---------- */
+@media (max-width:1024px) and (min-width:769px){
+  .hero-grid{grid-template-columns:1fr;grid-template-areas:"head" "media" "body"}
+  .hero-media{max-width:520px;margin:36px auto 0;width:100%}
+  .hero-body .lead{max-width:640px}
+  .ing-grid{grid-template-columns:repeat(2,1fr)}
+  .ben-grid{grid-template-columns:repeat(2,1fr)}
+  .trust-strip{grid-template-columns:repeat(2,1fr)}
+  .jar-grid{grid-template-columns:1fr;gap:40px}
+  .jar-photo{max-width:560px}
+  .order-grid{grid-template-columns:1fr;gap:48px}
+  .faq-grid{grid-template-columns:1fr;gap:40px}
+  .faq-photo{max-width:440px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+
+/* ---------- Mobile ≤768 ---------- */
+@media (max-width:768px){
+  section.block{padding:64px 0}
+  .wrap{padding:0 20px}
+  .sec-head{margin-bottom:40px}
+  .sec-head h2{font-size:34px}
+  .hero{padding:36px 0 56px}
+  .hero-grid{grid-template-columns:1fr;grid-template-areas:"head" "media" "body";margin-bottom:28px}
+  .hero-head h1{font-size:clamp(54px,15vw,64px)}
+  .hero-urdu{font-size:22px}
+  .hero-media{margin-top:24px}
+  .hero-media::before{transform:translate(10px,10px)}
+  .video-card{max-height:390px}
+  .ticket{left:-4px;bottom:-14px}
+  .ticket b{font-size:20px}
+  .hero-body{display:flex;flex-direction:column}
+  .hero-body .price-row{order:1;margin-top:18px}
+  .hero-body .lead{order:2;margin-top:14px}
+  .hero-body .cta-row{order:3}
+  .hero-body .micro-trust{order:4}
+  .cta-row{flex-direction:column}
+  .cta-row .btn{width:100%}
+  .micro-trust{text-align:center}
+  .trust-strip{grid-template-columns:repeat(2,1fr);gap:20px}
+  .ing-grid{grid-template-columns:1fr 1fr}
+  .ben-grid{grid-template-columns:1fr}
+  .jar-grid{grid-template-columns:1fr;gap:36px}
+  .jar-copy h2,.order-copy h2{font-size:34px}
+  .jar-num{font-size:56px}
+  .texture img{height:340px}
+  .texture figcaption{padding-bottom:48px}
+  .pack-grid{grid-template-columns:1fr;max-width:440px;margin:0 auto}
+  .reel-grid{grid-template-columns:1fr;max-width:440px}
+  .order-grid{grid-template-columns:1fr;gap:44px}
+  .f-row{grid-template-columns:1fr}
+  .faq-grid{grid-template-columns:1fr;gap:36px}
+  .faq-photo{max-width:440px}
+  .foot-grid{grid-template-columns:1fr;gap:36px;padding:52px 0 32px}
+}
+
+/* ---------- Small phone ≤520 ---------- */
+@media (max-width:520px){
+  .ing-grid{grid-template-columns:1fr}
+  .trust-strip{font-size:13px}
+  .header-wa{padding:10px 14px;font-size:13px}
+  .brand span{font-size:19px}
+  .field input,.field select,.field textarea{font-size:16px}
+  .form-card{padding:26px 20px}
+  .pack{padding:30px 22px}
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion:reduce){
+  .ticker-track{animation:none}
+  .hero-head h1{animation:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="brand" href="#" aria-label="ZamRaal.pk — home">
+      <img src="assets/logo.jpg" alt="ZamRaal.pk logo">
+      <span>ZamRaal.pk</span>
+    </a>
+    <a class="btn btn-wa header-wa" href="https://wa.me/923707333240?text=Assalam-o-Alaikum%2C%20I%20want%20to%20order%20Jismaagh%20(300g%20%E2%80%94%20Rs%201%2C500)." target="_blank" rel="noopener">💬 WhatsApp</a>
+  </div>
+</header>
+
+<main>
+  <!-- 1. HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-head">
+          <p class="eyebrow">✦ Pakistan's Premium Natural Superfood</p>
+          <h1>Jismaagh<span class="dot">.</span></h1>
+          <p class="hero-urdu">جسماغ — صحت، قدرت سے جڑی ہو</p>
+        </div>
+        <div class="hero-media">
+          <div class="video-card">
+            <video src="assets/reel-1.mp4" poster="assets/reel-1-poster.jpg" autoplay muted loop playsinline aria-label="Real video: the Jismaagh jar being opened and scooped"></video>
+          </div>
+          <div class="ticket"><b>Rs 1,500</b><span>300g jar</span></div>
+        </div>
+        <div class="hero-body">
+          <p class="lead">Jism + Dimagh — physical strength and mental sharpness in one jar. 30+ rare, premium natural ingredients in a chocolate-like, jam-textured superfood. Not bitter. Delicious.</p>
+          <div class="price-row">
+            <span class="price">Rs 1,500</span>
+            <span class="per">/ 300g jar • Cash on Delivery</span>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-wa" href="https://wa.me/923707333240?text=Assalam-o-Alaikum%2C%20I%20want%20to%20order%201%20x%20Jismaagh%20%E2%80%94%201%20Jar%20(300g)%20%E2%80%94%20Rs%201%2C500." target="_blank" rel="noopener">💬 Order on WhatsApp →</a>
+            <a class="btn btn-ghost" href="#packs">View Packs</a>
+          </div>
+          <p class="micro-trust">Lab-tested • 100% Natural • No steroids</p>
+        </div>
+      </div>
+      <div class="trust-strip">
+        <div><div class="t-val">30+ Ingredients</div><div class="t-lab">Premium dry fruits &amp; herbs</div></div>
+        <div><div class="t-val">100% Natural</div><div class="t-lab">No steroids, no artificial colour</div></div>
+        <div><div class="t-val">Lab-Tested</div><div class="t-lab">Food Authority &amp; PCSIR approved*</div></div>
+        <div><div class="t-val">Cash on Delivery</div><div class="t-lab">Order on WhatsApp</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <div class="ticker-seq">
+        <span>Chilghoza</span><span class="sep">•</span><span>Pista</span><span class="sep">•</span><span>Badam</span><span class="sep">•</span><span>Akhrot</span><span class="sep">•</span><span>Kaju</span><span class="sep">•</span><span>Pure Honey</span><span class="sep">•</span><span>Amla</span><span class="sep">•</span><span>Saffron</span><span class="sep">•</span><span>Sesame</span><span class="sep">•</span><span>30+ Ingredients</span><span class="sep">•</span>
+      </div>
+      <div class="ticker-seq">
+        <span>Chilghoza</span><span class="sep">•</span><span>Pista</span><span class="sep">•</span><span>Badam</span><span class="sep">•</span><span>Akhrot</span><span class="sep">•</span><span>Kaju</span><span class="sep">•</span><span>Pure Honey</span><span class="sep">•</span><span>Amla</span><span class="sep">•</span><span>Saffron</span><span class="sep">•</span><span>Sesame</span><span class="sep">•</span><span>30+ Ingredients</span><span class="sep">•</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. WHAT'S INSIDE -->
+  <section class="block" id="ingredients">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Inside Every Jar</p>
+        <h2>Six rare ingredients. One powerful blend.</h2>
+        <div class="rule"></div>
+        <p>Chilghoza, pista and pure honey — plus amla, saffron and rare seeds. Nothing artificial, ever.</p>
+      </div>
+      <div class="ing-grid">
+        <div class="card"><div class="num">01</div><h3>Chilghoza</h3><div class="tag">Pine Nuts</div><p>Rare, premium, energy-rich — the heart of the blend.</p></div>
+        <div class="card"><div class="num">02</div><h3>Pista</h3><div class="tag">Pistachio</div><p>Protein and healthy fats, in every spoon.</p></div>
+        <div class="card"><div class="num">03</div><h3>Badam</h3><div class="tag">Almond</div><p>For memory and focus, naturally.</p></div>
+        <div class="card"><div class="num">04</div><h3>Akhrot</h3><div class="tag">Walnut</div><p>Brain food, the way nature made it.</p></div>
+        <div class="card"><div class="num">05</div><h3>Kaju</h3><div class="tag">Cashew</div><p>Strength in every bite.</p></div>
+        <div class="card"><div class="num">06</div><h3>Pure Honey</h3><div class="tag">+ Amla &amp; Saffron</div><p>Natural sweetness, golden glow.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. THE JAR -->
+  <section class="block jar-band">
+    <div class="wrap jar-grid">
+      <div class="jar-copy">
+        <div class="jar-num">30+</div>
+        <h2>Ingredients. <em>One Jar.</em></h2>
+        <div class="rule-left"></div>
+        <p>They all come together — in Jismaagh. A majoon made the slow, honest way: premium dry fruits, pure honey and rare herbs, blended into a rich, chocolate-like paste with a dry-fruit crunch.</p>
+        <p class="gold-line">Taste it once, and you'll know.</p>
+      </div>
+      <div class="jar-photo">
+        <img src="assets/sealed-jar.webp" alt="Sealed jar of Jismaagh on natural stone">
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. WHY JISMAAGH -->
+  <section class="block" id="benefits">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Why Jismaagh</p>
+        <h2>Strength in every spoon.</h2>
+        <div class="rule"></div>
+        <p>Six promises, in every jar — the brand's claims, from 30+ natural ingredients.</p>
+      </div>
+      <div class="ben-grid">
+        <div class="ben-card"><div class="check">✓</div><h3>Brain &amp; Memory</h3><p>Supports focus and memory.</p></div>
+        <div class="ben-card"><div class="check">✓</div><h3>Energy &amp; Stamina</h3><p>A natural energy booster.</p></div>
+        <div class="ben-card"><div class="check">✓</div><h3>Healthy Weight Gain</h3><p>Gain weight the healthy way.</p></div>
+        <div class="ben-card"><div class="check">✓</div><h3>Skin &amp; Hair</h3><p>Amla, sesame and water chestnut for glow.</p></div>
+        <div class="ben-card"><div class="check">✓</div><h3>Immunity &amp; Vitality</h3><p>Inner health and natural immunity.</p></div>
+        <div class="ben-card"><div class="check">✓</div><h3>100% Natural</h3><p>Pure honey and dry fruits, no steroids.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. TEXTURE BAND -->
+  <section class="texture">
+    <figure>
+      <img src="assets/texture-open-jar.webp" alt="Open jar of Jismaagh — thick, seed-filled, chocolate-like paste with a gold spoon">
+      <figcaption>The real texture — thick, seed-filled, chocolate-like.</figcaption>
+    </figure>
+  </section>
+
+  <!-- 7. PACKS -->
+  <section class="block packs" id="packs">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Packs &amp; Pricing</p>
+        <h2>Pick your pack.</h2>
+        <div class="rule"></div>
+        <p>One tap opens WhatsApp with your order ready to send. Cash on Delivery — no advance, no card.</p>
+      </div>
+      <div class="pack-grid">
+        <div class="pack" data-jars="1" data-price="1500" data-name="Jismaagh — 1 Jar (300g)">
+          <span class="ptag">Starter</span>
+          <h3>1 Jar</h3>
+          <div class="psub">300g • Try it first</div>
+          <div class="pprice">Rs 1,500</div>
+          <div class="psave">Rs 1,500 per jar</div>
+          <div class="stepper">
+            <button type="button" class="step-minus" aria-label="Decrease quantity">−</button>
+            <span class="qty-val">1</span>
+            <button type="button" class="step-plus" aria-label="Increase quantity">+</button>
+          </div>
+          <a class="btn btn-wa pack-order" href="#" target="_blank" rel="noopener">💬 Order — Rs 1,500</a>
+        </div>
+        <div class="pack featured" data-jars="2" data-price="3000" data-name="Jismaagh — 2 Jars (300g each)">
+          <span class="ptag">★ Most Popular</span>
+          <h3>2 Jars</h3>
+          <div class="psub">300g each • For the family</div>
+          <div class="pprice">Rs 3,000</div>
+          <div class="psave">Rs 1,500 per jar</div>
+          <div class="stepper">
+            <button type="button" class="step-minus" aria-label="Decrease quantity">−</button>
+            <span class="qty-val">1</span>
+            <button type="button" class="step-plus" aria-label="Increase quantity">+</button>
+          </div>
+          <a class="btn btn-wa pack-order" href="#" target="_blank" rel="noopener">💬 Order — Rs 3,000</a>
+        </div>
+        <div class="pack" data-jars="3" data-price="4500" data-name="Jismaagh — 3 Jars (300g each)">
+          <span class="ptag">Best Value</span>
+          <h3>3 Jars</h3>
+          <div class="psub">300g each • Stock up</div>
+          <div class="pprice">Rs 4,500</div>
+          <div class="psave">Rs 1,500 per jar</div>
+          <div class="stepper">
+            <button type="button" class="step-minus" aria-label="Decrease quantity">−</button>
+            <span class="qty-val">1</span>
+            <button type="button" class="step-plus" aria-label="Increase quantity">+</button>
+          </div>
+          <a class="btn btn-wa pack-order" href="#" target="_blank" rel="noopener">💬 Order — Rs 4,500</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. WATCH IT -->
+  <section class="block" id="watch">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Watch Jismaagh</p>
+        <h2>See it. Taste it. Feel it.</h2>
+        <div class="rule"></div>
+        <p>Real videos from ZamRaal on Instagram — the jar, the texture, the real product.</p>
+      </div>
+      <div class="reel-grid">
+        <a class="reel-card" href="https://www.instagram.com/reel/Dg92GKesqKe/" target="_blank" rel="noopener" aria-label="Watch The Real Jismaagh on Instagram">
+          <video src="assets/reel-1.mp4" poster="assets/reel-1-poster.jpg" autoplay muted loop playsinline aria-label="The Real Jismaagh — the jar being opened"></video>
+          <span class="ig">Instagram</span>
+          <span class="play">▶</span>
+          <span class="scrim"><b>The Real Jismaagh</b><span>Watch the jar open — thick, seed-filled texture</span></span>
+        </a>
+        <a class="reel-card" href="https://www.instagram.com/reel/Dg0k1RegsN7/" target="_blank" rel="noopener" aria-label="Watch Fuel Your Ambition on Instagram">
+          <video src="assets/reel-2.mp4" poster="assets/reel-2-poster.jpg" autoplay muted loop playsinline aria-label="Fuel Your Ambition — the Jismaagh jar"></video>
+          <span class="ig">Instagram</span>
+          <span class="play">▶</span>
+          <span class="scrim"><b>Fuel Your Ambition</b><span>Pure energy for mind and body</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. ORDER FORM -->
+  <section class="block order-sec" id="order">
+    <div class="wrap order-grid">
+      <div class="order-copy">
+        <p class="eyebrow on-dark">Order on WhatsApp</p>
+        <h2>Your jar is one message away.</h2>
+        <p>Fill in your details and tap send — your order opens in WhatsApp, ready to send. No account, no card, no advance.</p>
+        <ul class="contact-list">
+          <li><b>WhatsApp</b><a href="https://wa.me/923707333240" target="_blank" rel="noopener">0370-7333240</a></li>
+          <li><b>Email</b><a href="mailto:zamraal777@gmail.com">zamraal777@gmail.com</a></li>
+          <li><b>Instagram</b><a href="https://www.instagram.com/zamraal.pk/" target="_blank" rel="noopener">@zamraal.pk</a></li>
+          <li><b>Based in</b><span>Lahore, Pakistan</span></li>
+        </ul>
+        <p class="order-note"><b>Delivery charges and delivery time are confirmed on WhatsApp.</b></p>
+      </div>
+      <form class="form-card" id="orderForm">
+        <h3>Order Jismaagh</h3>
+        <p class="f-sub">Your details go straight into a WhatsApp message — nothing is stored here.</p>
+        <div class="field">
+          <label for="f-name">Your Name</label>
+          <input type="text" id="f-name" name="name" required autocomplete="name" placeholder="Your full name">
+        </div>
+        <div class="f-row">
+          <div class="field">
+            <label for="f-phone">Phone / WhatsApp</label>
+            <input type="tel" id="f-phone" name="phone" required autocomplete="tel" placeholder="03XX-XXXXXXX">
+          </div>
+          <div class="field">
+            <label for="f-city">City</label>
+            <input type="text" id="f-city" name="city" required autocomplete="address-level2" placeholder="Your city">
+          </div>
+        </div>
+        <div class="f-row">
+          <div class="field">
+            <label for="f-product">Product</label>
+            <select id="f-product" name="product">
+              <option value="1">Jismaagh — 1 Jar (300g) — Rs 1,500</option>
+              <option value="2">Jismaagh — 2 Jars (300g each) — Rs 3,000</option>
+              <option value="3">Jismaagh — 3 Jars (300g each) — Rs 4,500</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-qty">Quantity</label>
+            <input type="number" id="f-qty" name="qty" min="1" max="10" value="1">
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-delivery">Delivery</label>
+          <input type="text" id="f-delivery" value="Cash on Delivery" disabled>
+        </div>
+        <div class="field">
+          <label for="f-address">Delivery Address</label>
+          <textarea id="f-address" name="address" rows="2" placeholder="House, street, area"></textarea>
+        </div>
+        <div class="total-box"><span>Total</span><b id="form-total">Rs 1,500</b></div>
+        <button class="btn btn-wa form-submit" type="submit">Send Order on WhatsApp →</button>
+        <p class="form-note">Opens WhatsApp with your order written — you just tap send.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- 10. FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Good to Know</p>
+        <h2>Questions, answered.</h2>
+        <div class="rule"></div>
+        <p>Anything else — just ask on WhatsApp.</p>
+      </div>
+      <div class="faq-grid">
+        <div>
+          <div class="faq-item">
+            <h3>How do I pay?</h3>
+            <p>Cash on Delivery. You pay when the jar reaches you — no advance, no card needed.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How long does delivery take?</h3>
+            <p>Delivery time and charges depend on your city — confirm them on WhatsApp before ordering.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How do I use Jismaagh?</h3>
+            <p>Dose and usage depend on age and goal — ask on WhatsApp and we'll guide you.</p>
+          </div>
+        </div>
+        <div class="faq-photo">
+          <img src="assets/ramadan.webp" alt="Jismaagh jar with a lantern under a crescent moon">
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="assets/logo.jpg" alt="ZamRaal.pk logo">
+        <div class="fname">ZamRaal.pk</div>
+        <div class="furdu">پہچان ان کی، جو بہترین کا انتخاب کرتے ہیں۔</div>
+        <p>Jismaagh — the health connected to nature. Premium natural superfood, made in Lahore.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="foot-list">
+          <li>WhatsApp: <a href="https://wa.me/923707333240" target="_blank" rel="noopener">0370-7333240</a></li>
+          <li>Email: <a href="mailto:zamraal777@gmail.com">zamraal777@gmail.com</a></li>
+          <li>Instagram: <a href="https://www.instagram.com/zamraal.pk/" target="_blank" rel="noopener">@zamraal.pk</a></li>
+          <li>Lahore, Pakistan</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="foot-list">
+          <li><a href="https://wa.me/923707333240?text=Assalam-o-Alaikum%2C%20I%20want%20to%20order%20Jismaagh%20(300g%20%E2%80%94%20Rs%201%2C500)." target="_blank" rel="noopener">Order on WhatsApp</a></li>
+          <li><a href="#packs">View Packs</a></li>
+          <li><a href="#watch">Watch the Reels</a></li>
+          <li><a href="#order">Order Form</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>Jismaagh is a food supplement, not a medicine. Lab-tested and Food Authority &amp; PCSIR approval are brand claims. Benefits listed are the brand's claims, not medical guarantees.</p>
+      <p class="copy">© 2026 ZamRaal.pk — Lahore, Pakistan. Delivery charges and delivery time are confirmed on WhatsApp.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-bar">
+  <div>
+    <div class="sb-lab">Jismaagh • 300g</div>
+    <div class="sb-price">Rs 1,500</div>
+  </div>
+  <a class="btn btn-wa" href="https://wa.me/923707333240?text=Assalam-o-Alaikum%2C%20I%20want%20to%20order%20Jismaagh%20(300g%20%E2%80%94%20Rs%201%2C500)." target="_blank" rel="noopener">💬 Order</a>
+</div>
+
+<script>
+(function(){
+  var WA = 'https://wa.me/923707333240?text=';
+  function fmt(n){ return n.toLocaleString('en-US'); }
+
+  /* --- Pack steppers --- */
+  document.querySelectorAll('.pack').forEach(function(card){
+    var packPrice = +card.getAttribute('data-price');
+    var packName = card.getAttribute('data-name');
+    var qty = 1;
+    var qtyEl = card.querySelector('.qty-val');
+    var btn = card.querySelector('.pack-order');
+    function render(){
+      var total = qty * packPrice;
+      qtyEl.textContent = qty;
+      btn.textContent = '\uD83D\uDCAC Order \u2014 Rs ' + fmt(total);
+      btn.href = WA + encodeURIComponent('Assalam-o-Alaikum, I want to order ' + qty + ' x ' + packName + ' \u2014 Rs ' + fmt(total) + '.');
+    }
+    card.querySelector('.step-minus').addEventListener('click', function(){ if(qty > 1){ qty--; render(); } });
+    card.querySelector('.step-plus').addEventListener('click', function(){ if(qty < 10){ qty++; render(); } });
+    render();
+  });
+
+  /* --- Order form --- */
+  var PACKS = {
+    '1': { name: 'Jismaagh \u2014 1 Jar (300g)', price: 1500 },
+    '2': { name: 'Jismaagh \u2014 2 Jars (300g each)', price: 3000 },
+    '3': { name: 'Jismaagh \u2014 3 Jars (300g each)', price: 4500 }
+  };
+  var form = document.getElementById('orderForm');
+  var productSel = document.getElementById('f-product');
+  var qtyInput = document.getElementById('f-qty');
+  var totalEl = document.getElementById('form-total');
+  function formState(){
+    var p = PACKS[productSel.value] || PACKS['1'];
+    var q = parseInt(qtyInput.value, 10);
+    if (isNaN(q)) q = 1;
+    q = Math.min(10, Math.max(1, q));
+    return { p: p, q: q, total: p.price * q };
+  }
+  function renderFormTotal(){
+    var s = formState();
+    totalEl.textContent = 'Rs ' + fmt(s.total);
+  }
+  productSel.addEventListener('change', renderFormTotal);
+  qtyInput.addEventListener('input', function(){
+    var s = formState();
+    if (+qtyInput.value !== s.q) qtyInput.value = s.q;
+    renderFormTotal();
+  });
+  qtyInput.addEventListener('change', renderFormTotal);
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('f-name').value.trim();
+    var phone = document.getElementById('f-phone').value.trim();
+    var city = document.getElementById('f-city').value.trim();
+    var address = document.getElementById('f-address').value.trim();
+    if (!name || !phone || !city){
+      if (!name) document.getElementById('f-name').focus();
+      else if (!phone) document.getElementById('f-phone').focus();
+      else document.getElementById('f-city').focus();
+      return;
+    }
+    var s = formState();
+    var msg = 'Assalam-o-Alaikum, I want to order Jismaagh.\n\n'
+      + 'Name: ' + name + '\n'
+      + 'Phone: ' + phone + '\n'
+      + 'City: ' + city + '\n'
+      + 'Product: ' + s.p.name + '\n'
+      + 'Quantity: ' + s.q + '\n'
+      + 'Total: Rs ' + fmt(s.total) + '\n'
+      + 'Address: ' + address + '\n\n'
+      + 'Please confirm delivery charges and delivery time.';
+    window.open(WA + encodeURIComponent(msg), '_blank');
+  });
+  renderFormTotal();
+})();
+</script>
+</body>
+</html>
