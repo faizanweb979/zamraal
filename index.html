@@ -7,7 +7,7 @@
 <meta name="description" content="Jismaagh — Pakistan's premium natural superfood. 30+ rare ingredients, 300g jar, Rs 1,500. Order on WhatsApp, Cash on Delivery.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;700;800&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --brown:#2B1A12; --brown2:#241610; --cream:#FFF8EC; --cream2:#FDF3DF;
@@ -56,9 +56,9 @@ header{position:sticky;top:0;z-index:50;background:rgba(43,26,18,.97)}
 .hero{background:var(--cream);padding:72px 0 80px}
 .hero-grid{display:grid;grid-template-columns:1fr .9fr;grid-template-areas:"head media" "body media";column-gap:64px;align-items:start;margin-bottom:36px}
 .hero-head{grid-area:head}
-.hero-head h1{font-size:96px;line-height:.95;margin-top:16px;animation:fadeUp .8s ease-out both}
-.hero-head h1 .dot{color:var(--gold)}
-.hero-urdu{font-family:Fraunces,Georgia,serif;font-size:28px;color:var(--gold);margin-top:16px}
+.hero-head h1.label-title{font-family:'Noto Nastaliq Urdu',serif;font-size:88px;line-height:1.9;color:var(--gold);margin-top:6px;animation:fadeUp .8s ease-out both;text-align:left}
+.label-line{font-family:'Noto Nastaliq Urdu',serif;font-size:24px;line-height:1.9;color:var(--brown);margin-top:0;text-align:left}
+.label-line.label-orange{color:var(--orange)}
 .hero-media{grid-area:media;position:relative}
 .hero-media::before{content:"";position:absolute;inset:0;transform:translate(16px,16px);border:1px solid var(--gold);border-radius:24px;z-index:0}
 .video-card{position:relative;z-index:1;aspect-ratio:4/5;border-radius:24px;overflow:hidden;
@@ -257,8 +257,8 @@ footer h4{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:upp
   .sec-head h2{font-size:34px}
   .hero{padding:36px 0 56px}
   .hero-grid{grid-template-columns:1fr;grid-template-areas:"head" "media" "body";margin-bottom:28px}
-  .hero-head h1{font-size:clamp(54px,15vw,64px)}
-  .hero-urdu{font-size:22px}
+  .hero-head h1.label-title{font-size:clamp(52px,14vw,60px)}
+  .label-line{font-size:19px}
   .hero-media{margin-top:24px}
   .hero-media::before{transform:translate(10px,10px)}
   .video-card{max-height:390px}
@@ -327,8 +327,9 @@ footer h4{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:upp
       <div class="hero-grid">
         <div class="hero-head">
           <p class="eyebrow">✦ Pakistan's Premium Natural Superfood</p>
-          <h1>Jismaagh<span class="dot">.</span></h1>
-          <p class="hero-urdu">جسماغ — صحت، قدرت سے جڑی ہو</p>
+          <h1 class="label-title" lang="ur" dir="rtl">جسماغ</h1>
+          <p class="label-line" lang="ur" dir="rtl">جسمانی و دماغی طاقت</p>
+          <p class="label-line label-orange" lang="ur" dir="rtl">قدرتی طاقت بخش خوراک</p>
         </div>
         <div class="hero-media">
           <div class="video-card">
